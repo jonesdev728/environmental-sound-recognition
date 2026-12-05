@@ -92,8 +92,8 @@ You will need:
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/jonesdev728/SoundRecognitionTool.git
-cd SoundRecognitionTool
+git clone https://github.com/jonesdev728/environmental-sound-recognition.git
+cd environmental-sound-recognition
 ```
 
 Replace the placeholder GitHub URL with the actual repository URL.
